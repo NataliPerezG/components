@@ -1,0 +1,30 @@
+.three {
+    background-color: wheat;
+    color: whitesmoke;
+    position: relative;
+    overflow: hidden;
+
+    & span {
+        color: whitesmoke;
+        letter-spacing: 1px;
+        position: relative;
+        z-index: 5;
+        mix-blend-mode: difference;
+    }
+
+    &::before {
+        content: '';
+        position: absolute;
+        z-index: 1;
+        height: 100%;
+        width: 100%;
+        background-color: purple;
+        top: 0;
+        left: -100%;
+        transition: .5s ease;
+    }
+
+    &:hover::before {
+        left: 0;
+    }
+}

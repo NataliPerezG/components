@@ -1,0 +1,42 @@
+.five {
+    background-color: black;
+    color: whitesmoke;
+    position: relative;
+    overflow: hidden;
+    transition: background-color 1s linear;
+
+    & .cont-arrow {
+        width: 30px;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        position: absolute;
+        top: 0;
+        left: -50px;
+        z-index: 5px;
+        transition: 3s ease;
+        opacity: 0;
+    }
+
+    & span {
+        color: white;
+        letter-spacing: 1px;
+        position: relative;
+        left: 5px;
+        z-index: 5;
+        transition: 1s ease;
+    }
+
+    &:hover {
+        background-color: darkolivegreen;
+    }
+
+    &:hover span {
+        left: -50px
+    }
+
+    &:hover .cont-arrow {
+        opacity: 1;
+        left: 120px;
+    }
+}

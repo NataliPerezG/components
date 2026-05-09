@@ -1,0 +1,28 @@
+.six {
+    background-color: purple;
+    position: relative;
+    z-index: 10;
+    overflow: hidden;
+    transition: box-shadow 5s;
+
+    & span {
+        width: 280px;
+        height: 60px;
+        border-radius: 45%;
+        background-color: rgba(220, 220, 220, 0.678);
+        position: absolute;
+        top: -5px;
+        left: -200%;
+        z-index: 10;
+        transition: top .4s, left 1s;
+    }
+
+    &:hover span {
+        left: 100%;
+    }
+
+    &:hover {
+        color: darkblue;
+    }
+
+}

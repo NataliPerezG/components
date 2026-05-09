@@ -1,0 +1,44 @@
+.one {
+    position: relative;
+    background-color: black;
+    border-radius: 10px;
+    overflow: hidden;
+    -webkit-box-reflect: below .5px linear-gradient(transparent, rgba(0, 0, 0, 1));
+
+    & p {
+        color: whitesmoke;
+        letter-spacing: 1px;
+        position: relative;
+        z-index: 100;
+    }
+
+    &::after {
+        content: '';
+        width: 50%;
+        height: 100%;
+        background-color: darkred;
+        position: absolute;
+        top: -100%;
+        left: 0;
+        transition: .5s;
+    }
+
+    &::before {
+        content: '';
+        width: 50%;
+        height: 100%;
+        background-color: darkred;
+        position: absolute;
+        bottom: -100%;
+        right: 0;
+        transition: .5s;
+    }
+
+    &:hover::after {
+        top: 0;
+    }
+
+    &:hover::before {
+        bottom: 0;
+    }
+}
